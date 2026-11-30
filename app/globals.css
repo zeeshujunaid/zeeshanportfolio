@@ -496,13 +496,18 @@ html.lenis body {
   transform-style: preserve-3d;
 }
 
-/* PHONE */
+/* PHONE
+   --r = video ki chorai / oonchai. Apni video ka size dekh ke yeh badlo:
+   1170x2532 -> 0.4615   |   1080x2400 -> 0.45   |   1080x1920 -> 0.5625 */
 .phone {
+  --h: min(76vh, 660px);
+  --r: 0.4615;
+  --k: 0.018;
   position: relative;
-  height: min(68vh, 560px);
-  aspect-ratio: 9 / 19;
-  padding: 10px;
-  border-radius: 46px;
+  height: var(--h);
+  aspect-ratio: calc(var(--r) * (1 - 2 * var(--k)) + 2 * var(--k));
+  padding: calc(var(--h) * var(--k));
+  border-radius: calc(var(--h) * 0.085);
   background: #05060f;
   box-shadow: 0 40px 80px rgba(0, 0, 0, 0.55), inset 0 0 0 2px #2b3060;
 }
@@ -511,23 +516,22 @@ html.lenis body {
   position: relative;
   width: 100%;
   height: 100%;
-  border-radius: 36px;
+  border-radius: calc(var(--h) * 0.068);
   overflow: hidden;
   background: #000;
 }
 
 .phone-island {
   position: absolute;
-  top: 10px;
+  top: 1.6%;
   left: 50%;
   transform: translateX(-50%);
   width: 28%;
-  height: 22px;
+  height: 3.2%;
   border-radius: 99px;
   background: #000;
   z-index: 2;
 }
-
 .phone-btn {
   position: absolute;
   right: -3px;
@@ -712,9 +716,9 @@ html.lenis body {
 .contact-mail {
   display: block;
   margin-top: clamp(24px, 5vh, 56px);
-  font-size: clamp(26px, 7vw, 112px);
+  font-size: clamp(20px, 5vw, 110px);
   font-weight: 800;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.01em;
   overflow-wrap: anywhere;
   transition: color 0.25s;
 }
@@ -731,6 +735,43 @@ html.lenis body {
 .ml:hover {
   transform: translateY(-0.14em) rotate(-6deg);
   color: var(--ac);
+}
+
+button.contact-mail {
+  background: none;
+  border: 0;
+  padding: 0;
+  width: 100%;
+  color: inherit;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin-top: clamp(20px, 3vh, 32px);
+}
+
+.copy-note {
+  color: var(--mut);
+  font-size: 14px;
+  min-width: 170px;
+}
+
+.contact-alt {
+  color: var(--mut);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+  font-size: 15px;
+}
+
+.contact-alt:hover {
+  color: var(--ac);
+  border-color: var(--ac);
 }
 
 .socials {

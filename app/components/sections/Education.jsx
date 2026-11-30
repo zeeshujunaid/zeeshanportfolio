@@ -3,9 +3,8 @@ import { motion } from "framer-motion";
 import SplitReveal from "../ui/SplitReveal";
 
 const items = [
-  { year: "2022 – 2026", title: "Your Degree Name", place: "Your University" },
-  { year: "2024", title: "Course or certificate", place: "Platform / Institute" },
-  { year: "2023", title: "Course or certificate", place: "Platform / Institute" },
+  { year: "2024", title: "Web and Mobile App developer", place: "SMIT" },
+  { year: "2023", title: "Intermediate In Commerce", place: "Sindh Private College" },
 ];
 
 export default function Education() {
