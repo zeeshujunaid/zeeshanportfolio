@@ -11,10 +11,12 @@ import {
 import { INTRO_DELAY } from "../ui/Preloader";
 
 const badges = [
-  { t: "Flutter", c: "b1", d: 40 },
-  { t: "Unity", c: "b2", d: -50 },
+  { t: "React Native", c: "b1", d: 40 },
+  { t: "Expo", c: "b2", d: -50 },
   { t: "Firebase", c: "b3", d: 60 },
-  { t: "React", c: "b4", d: -35 },
+  { t: "Next.js", c: "b4", d: -60 },
+  { t: "Node.js", c: "b5", d: 40 },
+  { t: "React", c: "b6", d: -30 },
 ];
 
 // Scroll ka kitna hissa name ke split hone mein lagta hai (0.85 = 85%)
@@ -193,7 +195,7 @@ export default function Hero() {
         >
           <motion.div className="hero-img" style={{ scale: imgScale }}>
             <Image
-              src="/images/me.png"
+              src="/me.jpg"
               alt="Zeeshan Junaid"
               fill
               priority
@@ -203,7 +205,7 @@ export default function Hero() {
         </motion.div>
 
         {badges.map((b, i) => (
-          <Badge key={b.t} b={b} i={i} mx={mx} my={my} />
+          <Badge key={b.c} b={b} i={i} mx={mx} my={my} />
         ))}
 
         <motion.p
