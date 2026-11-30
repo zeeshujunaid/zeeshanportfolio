@@ -70,11 +70,18 @@ html.lenis body {
   font-weight: 600;
 }
 
-.nav-links {
-  display: flex;
-  gap: 26px;
-  font-weight: 500;
-  font-size: 15px;
+.nav-resume {
+  padding: 9px 20px;
+  border: 1.5px solid #fff;
+  border-radius: 99px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.25s, color 0.25s;
+}
+
+.nav-resume:hover {
+  background: #fff;
+  color: #000;
 }
 
 /* =========================================================
@@ -896,10 +903,20 @@ html.lenis body {
     --pad: 6vw;
   }
 
-  .nav-links {
-    gap: 16px;
-    font-size: 14px;
-  }
+
+    .nav-resume {
+      padding: 9px 20px;
+      border: 1.5px solid #fff;
+      border-radius: 99px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.25s, color 0.25s;
+    }
+  
+    .nav-resume:hover {
+      background: #fff;
+      color: #000;
+    }
 
   .hero-pic {
     margin-top: 2vh;
@@ -1014,10 +1031,19 @@ html.lenis body {
     font-size: 14px;
   }
 
-  .nav-links {
-    gap: 12px;
-    font-size: 13px;
-  }
+ .nav-resume {
+   padding: 9px 20px;
+   border: 1.5px solid #fff;
+   border-radius: 99px;
+   font-size: 14px;
+   font-weight: 600;
+   transition: background 0.25s, color 0.25s;
+ }
+
+ .nav-resume:hover {
+   background: #fff;
+   color: #000;
+ }
 
   .hero-side {
     font-size: 12px;

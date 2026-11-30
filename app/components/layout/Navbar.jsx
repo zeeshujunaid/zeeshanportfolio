@@ -4,12 +4,14 @@ export default function Navbar() {
       <a href="#top" className="nav-logo">
         Zeeshan Junaid
       </a>
-      <div className="nav-links">
-        <a href="#mobile">Apps</a>
-        <a href="#web">Websites</a>
-        <a href="#contact">Contact</a>
-        <a href="#contact">Contact</a>
-      </div>
+      <a
+        href="/ZeeshanJunaidResume.pdf"
+        download="Zeeshan-Junaid-Resume.pdf"
+        className="nav-resume"
+        data-cursor="Download"
+      >
+        Resume
+      </a>
     </nav>
   );
 }
