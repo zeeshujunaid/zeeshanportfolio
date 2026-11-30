@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/components/layout/SmoothScroll.jsx", "app/components/layout/Navbar.jsx"  ],
   "exclude": ["node_modules"]
 }
