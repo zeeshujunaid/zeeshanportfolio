@@ -46,23 +46,12 @@ export default function Contact() {
         ))}
       </button>
 
-      <div className="contact-actions">
-        <span className="copy-note" aria-live="polite">
-          {copied ? "Email copied ✓" : "Click the email to copy it"}
-        </span>
-        <a className="btn" href={GMAIL} target="_blank" rel="noreferrer">
-          Open in Gmail
-        </a>
-        <a className="contact-alt" href={`mailto:${EMAIL}`}>
-          Open mail app
-        </a>
-      </div>
-
       <div className="socials">
         {[
           ["GitHub", "https://github.com/zeeshujunaid"],
           ["LinkedIn", "https://www.linkedin.com/in/zeeshu-junaid/"],
           ["Instagram", "https://www.instagram.com/zeeshu_developer/"],
+          ["Open in Gmail", GMAIL],
         ].map(([n, h]) => (
           <Magnetic key={n}>
             <a href={h} target="_blank" rel="noreferrer">
@@ -70,6 +59,11 @@ export default function Contact() {
             </a>
           </Magnetic>
         ))}
+        <Magnetic>
+          <button type="button" onClick={copy} aria-live="polite">
+            {copied ? "Email copied ✓" : "Copy email"}
+          </button>
+        </Magnetic>
       </div>
     </section>
   );

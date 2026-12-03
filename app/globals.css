@@ -500,9 +500,9 @@ html.lenis body {
    --r = video ki chorai / oonchai. Apni video ka size dekh ke yeh badlo:
    1170x2532 -> 0.4615   |   1080x2400 -> 0.45   |   1080x1920 -> 0.5625 */
 .phone {
-  --h: min(76vh, 660px);
-  --r: 0.4615;
-  --k: 0.018;
+  --h: min(86vh, 680px);
+  --r: 0.4620;
+  --k: 0.020;
   position: relative;
   height: var(--h);
   aspect-ratio: calc(var(--r) * (1 - 2 * var(--k)) + 2 * var(--k));
@@ -526,8 +526,8 @@ html.lenis body {
   top: 1.6%;
   left: 50%;
   transform: translateX(-50%);
-  width: 28%;
-  height: 3.2%;
+  width: 48%;
+  height: 3.8%;
   border-radius: 99px;
   background: #000;
   z-index: 2;
@@ -727,6 +727,22 @@ html.lenis body {
   color: var(--ac);
 }
 
+button.contact-mail {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  width: 100%;
+  color: var(--ac);
+  font-family: inherit;
+  line-height: inherit;
+  text-transform: none;
+  text-align: left;
+  cursor: pointer;
+}
+
 .ml {
   display: inline-block;
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s;
@@ -737,42 +753,7 @@ html.lenis body {
   color: var(--ac);
 }
 
-button.contact-mail {
-  background: none;
-  border: 0;
-  padding: 0;
-  width: 100%;
-  color: inherit;
-  font-family: inherit;
-  text-align: left;
-  cursor: pointer;
-}
 
-.contact-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 14px 22px;
-  margin-top: clamp(20px, 3vh, 32px);
-}
-
-.copy-note {
-  color: var(--mut);
-  font-size: 14px;
-  min-width: 170px;
-}
-
-.contact-alt {
-  color: var(--mut);
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 2px;
-  font-size: 15px;
-}
-
-.contact-alt:hover {
-  color: var(--ac);
-  border-color: var(--ac);
-}
 
 .socials {
   display: flex;
@@ -788,6 +769,20 @@ button.contact-mail {
 }
 
 .socials a:hover {
+  border-color: var(--ac);
+}
+
+.socials button {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 3px;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.socials button:hover {
   border-color: var(--ac);
 }
 
