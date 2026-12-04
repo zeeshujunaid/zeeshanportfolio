@@ -7,7 +7,8 @@ export const mobileProjects = [
     title: "Bid-IT-Win-IT",
     desc: "A Multiplayer Bidding Game Play Online or Challenge With Friends, view project to download ",
     tech: ["Expo", "React Native", "Firebase", "Real Time DataBase"],
-    video: "biditwinitgame.mp4",
+    video:
+      "https://res.cloudinary.com/dudx3of1n/video/upload/q_auto,w_540,vc_h264/Screen_Recording_20261203_204552_BidItWinIt_1_y3y9b4.mp4",
     link: "https://bid-it-win-it.vercel.app/",
     color: "#ff8a4c",
   },

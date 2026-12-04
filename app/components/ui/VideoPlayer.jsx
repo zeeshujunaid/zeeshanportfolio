@@ -27,5 +27,5 @@ export default function VideoPlayer({ src, title, color }) {
       </div>
     );
   }
-  return <video ref={ref} className="vid" src={src} muted loop playsInline preload="metadata" />;
+  return <video ref={ref} className="vid" src={src} loop playsInline preload="metadata" />;
 }
